@@ -1,0 +1,1 @@
+This app is strictly for personal use and does not collect or share user data.
